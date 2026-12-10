@@ -1,0 +1,1 @@
+# Synchronous_FIFO-Buffer-in-Verilog
